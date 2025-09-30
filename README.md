@@ -109,7 +109,6 @@ JWT_EXPIRES_IN=7d
 
 ```bash
 cd server
-cp .env.example .env      # fill in values
 npm install
 npm run dev               # starts Express on http://localhost:5000
 ```
@@ -132,13 +131,6 @@ curl http://localhost:5000/api/health
 ### 2) Frontend
 
 From the project root:
-
-```bash
-# If you keep a template:
-cp .env.example .env.development
-
-# Ensure it contains:
-# VITE_API_URL=http://localhost:5000
 
 npm install
 npm run dev              # starts Vite on http://localhost:8080
