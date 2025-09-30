@@ -45,6 +45,12 @@ TaskMaster is a full-stack task manager with email/password authentication, JWT-
 
 ---
 
+## Screencast
+
+https://drive.google.com/file/d/1sxjyF3f2JAtfWqvEKtStE-_70YGVX5sH/view?usp=sharing
+
+---
+
 ## 📁 Project Structure
 
 ```
