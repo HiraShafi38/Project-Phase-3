@@ -105,8 +105,6 @@ JWT_SECRET=<a-strong-random-string>
 JWT_EXPIRES_IN=7d
 ```
 
-> **Never commit real secrets.** Keep `/server/.env` out of git; use `.env.example` for placeholders.
-
 ---
 
 ## 🧑‍💻 Local Development
